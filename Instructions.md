@@ -14,3 +14,4 @@ There is no installation program. To start HotkeyNet, double click HotkeyNet.exe
 With Vista and Windows 7, you will probably need to run HotkeyNet as administrator to make it work properly.
 
 Next page
+[Next Page]
